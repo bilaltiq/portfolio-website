@@ -48,9 +48,10 @@ export const HeroSection = () => (
         style={{ animation: "fade-up 0.7s ease-out 0.55s forwards" }}
       >
         <p className="text-base lowercase leading-[1.5] text-muted-foreground">
-          i build things that go live inside someone else's stack. at finosu that was
-          llm voice and chat across 12 lenders, in front of 151.6k borrowers. before
-          that, cuda and graph networks at google explorecsr.
+          i’m a storyteller. i use tech to bring people into a story. at finosu,
+          that meant thinking about what 150k borrowers needed when they asked
+          about their loans. at google explorecsr, i wanted the judges to feel
+          something about a few silly AI renders.
         </p>
 
         <div className="mt-5 flex flex-col gap-2.5 sm:max-w-[24rem]">

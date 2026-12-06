@@ -32,7 +32,7 @@ const projects = [
     year: "2025",
     plate: "#f2efe6",
     description:
-      "We wanted to turn a CAD model into a line drawing. I rewrote part of the model in CUDA, and accuracy went from 87% to 93%.",
+      "We wanted a sketch that felt hand-drawn, starting from a CAD model. I rewrote part of the model in CUDA, and accuracy went from 87% to 93%.",
     tags: ["C++/CUDA", "Python", "PyTorch Geometric"],
     url: "https://github.com/bilaltiq/Sketch_Nerual_Rendering/tree/Bilal/GAN",
   },

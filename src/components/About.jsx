@@ -65,17 +65,17 @@ export const About = () => {
     <div className="grid gap-12 md:grid-cols-12 md:gap-10">
       <Reveal className="md:col-span-7">
         <p className="text-[clamp(1.35rem,2.6vw,2rem)] font-medium leading-[1.25] tracking-[-0.02em]">
-          At Finosu, even looking up a borrower’s account worked differently from
-          one lender to the next.
+          When someone asks about their loan, the answer has to make sense for
+          their account.
         </p>
         <p className="mt-6 max-w-[38rem] text-base leading-[1.6] text-muted-foreground">
-          Each lender had its own portal and its own way of storing customer data.
-          A lot of my work was getting the chat to pull up the right information
-          when somebody asked about their loan.
+          At Finosu, each lender had its own portal and its own way of storing
+          customer data. I built the tools that let the chat look up somebody’s
+          account before it answered.
         </p>
         <p className="mt-4 max-w-[38rem] text-base leading-[1.6] text-muted-foreground">
-          At Layout, I spent a lot of time figuring out what had to be in the room
-          planner and what could wait.
+          At Layout, the question was different. Could we help someone picture
+          what a room would look like before they moved a single piece of furniture?
         </p>
 
         <div className="mt-10 flex flex-wrap items-center gap-8">
