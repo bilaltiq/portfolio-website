@@ -2,7 +2,6 @@ import { NavBar } from "../components/NavBar";
 import { CustomCursor } from "../components/CustomCursor";
 import { PageWash } from "../components/PageWash";
 import { HeroSection } from "../components/HeroSection";
-import { Ticker } from "../components/Ticker";
 import { About } from "../components/About";
 import { Projects } from "../components/Projects";
 import { TechStack } from "../components/TechStack";
@@ -16,7 +15,6 @@ export const Home = () => (
 
     <main className="flex-1">
       <HeroSection />
-      <Ticker />
       <About />
       <Projects />
       <TechStack />

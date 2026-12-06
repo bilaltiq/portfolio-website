@@ -38,8 +38,7 @@ export const Footer = () => (
         </a>
 
         <p className="mt-5 max-w-[34rem] text-sm leading-[1.6] text-muted-foreground">
-          always up for talking about engineering, product, or anything in between.
-          i read everything that comes in.
+          If you’re working on something you’d like to show me, send it over.
         </p>
 
         <div className="mt-12 grid grid-cols-2 gap-8 md:mt-16 md:grid-cols-4">

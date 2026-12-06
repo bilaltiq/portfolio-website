@@ -153,8 +153,8 @@ export const FigurePlate = () => {
       </div>
 
       <div className="mt-3 flex items-baseline justify-between border-t border-border pt-3">
-        <span className="mono-label">fig. 01 — signal / form</span>
-        <span className="mono-label hidden sm:inline">cursor develops. try it.</span>
+        <span className="mono-label">portrait</span>
+        <span className="mono-label hidden sm:inline">hover to reveal color</span>
       </div>
     </div>
   );

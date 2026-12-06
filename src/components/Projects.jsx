@@ -21,7 +21,7 @@ const projects = [
     year: "2024 — Present",
     plate: "#8d7aa4",
     description:
-      "A 3D interior design tool I started with friends. Serverless AWS underneath, Stripe for billing, AI furniture generation, and Babylon.js doing the rendering.",
+      "I started Layout with friends. You can plan a room in 3D and generate furniture to try in it.",
     tags: ["TypeScript", "Next.js", "Babylon.js", "AWS CDK", "DynamoDB"],
     url: "https://withlayout.com",
   },
@@ -32,7 +32,7 @@ const projects = [
     year: "2025",
     plate: "#f2efe6",
     description:
-      "Turning CAD models into clean line drawings using graph attention networks. I rewrote the pipeline with custom CUDA ops, which made it 17% faster to train and took accuracy from 87% to 93%.",
+      "We wanted to turn a CAD model into a line drawing. I rewrote part of the model in CUDA, and accuracy went from 87% to 93%.",
     tags: ["C++/CUDA", "Python", "PyTorch Geometric"],
     url: "https://github.com/bilaltiq/Sketch_Nerual_Rendering/tree/Bilal/GAN",
   },
@@ -43,7 +43,7 @@ const projects = [
     year: "2026",
     plate: "#f2efe6",
     description:
-      "Can deep sequence models forecast SPY volatility better than plain baselines? Mostly no. LSTM was the best of the deep ones, Elastic Net and XGBoost still beat it, and nothing we tried beat just holding SPY. Final project at AIT Budapest.",
+      "For our final project in Budapest, we tried to predict how much SPY would move. Elastic Net and XGBoost beat our best neural model, and none of the strategies we tested beat holding SPY.",
     tags: ["PyTorch", "LSTM", "XGBoost", "Optuna"],
     url: "/Deep-Learning-Volatility-Prediction.pdf",
     external: false,
@@ -66,7 +66,7 @@ const projects = [
     year: "2025",
     plate: "#f2efe6",
     description:
-      "A file transfer protocol built up from crypto primitives: 5 sub-protocols, 7 commands, AES-GCM for encryption and RSA for key exchange. Sequence numbers and per-message nonces handle replay.",
+      "I built an encrypted file transfer protocol with seven commands. It uses AES-GCM for encryption, RSA for key exchange, and sequence numbers and nonces to prevent replay.",
     tags: ["Python", "AES-256-GCM", "RSA-OAEP", "HKDF", "TCP Sockets"],
     url: "https://github.com/bilaltiq",
   },
@@ -88,7 +88,7 @@ const projects = [
     year: "2025",
     plate: "#f2efe6",
     description:
-      "Trained 6,500+ layer-wise linear probes across BERT, mBERT and XLM-R in 50 languages, to find where AMR semantic roles actually become readable. Agent roles hit 0.90 accuracy, and it turns out multilingual encoders hold semantics about 5 layers deeper for lower-resource languages than for English.",
+      "Where does a language model pick up who did what in a sentence? We trained over 6,500 probes across 50 languages. In multilingual models, that information appeared about five layers deeper for lower-resource languages than for English.",
     tags: ["PyTorch", "HuggingFace Transformers", "scikit-learn"],
     url: "https://github.com/bilaltiq/Interpretable-Multilingual-AMR",
   },
@@ -134,16 +134,15 @@ export const Projects = () => {
   const shown = expanded ? projects : projects.slice(0, INITIAL);
 
   return (
-    <section id="work" className="container-site relative pt-24 md:pt-32">
+    <section id="work" className="container-site relative isolate pt-24 md:pt-32">
     <MarkWatermark
-      variant="outline"
       side="right"
-      size="104vmin"
-      top="-24%"
-      offset="-20%"
-      drift={120}
-      strokeWidth={0.22}
-      opacity="opacity-[0.45] dark:opacity-[0.4]"
+      size="86vmin"
+      top="2rem"
+      offset="-14%"
+      drift={36}
+      opacity="opacity-[0.09]"
+      className="blur-md"
     />
 
     <div className="section-rule mb-8 md:mb-10">
@@ -218,7 +217,7 @@ export const Projects = () => {
         rel="noopener noreferrer"
         className="link-line text-sm font-medium"
       >
-        everything else on GitHub ↗
+        more projects on GitHub ↗
       </a>
     </Reveal>
     </section>

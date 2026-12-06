@@ -17,11 +17,6 @@ export const MarkWatermark = ({
   offset = "-9%",
   opacity,
   drift = 90,
-  /* "fill" sits behind the section. "outline" draws a hairline contour over the
-     top of it, for sections whose content is opaque edge to edge and would
-     otherwise swallow the mark entirely. */
-  variant = "fill",
-  strokeWidth = 0.3,
   className,
 }) => {
   const ref = useRef(null);
@@ -62,35 +57,21 @@ export const MarkWatermark = ({
   return (
     <div
       aria-hidden="true"
-      className={cn(
-        "pointer-events-none absolute inset-0 overflow-hidden",
-        variant === "outline" ? "z-10" : "-z-10",
-        className
-      )}
+      className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
     >
       <svg
         ref={ref}
         viewBox={MARK_VIEWBOX}
         className={cn(
           "absolute text-brand will-change-transform",
-          opacity ?? "opacity-[0.11] dark:opacity-[0.15]"
+          opacity ?? "opacity-[0.11]",
+          className
         )}
         style={{ width: size, height: size, [side]: offset, top }}
       >
-        {[MARK_LOOP, MARK_RING].map((d, i) =>
-          variant === "outline" ? (
-            <path
-              key={i}
-              d={d}
-              fill="none"
-              stroke="currentColor"
-              strokeWidth={strokeWidth}
-              strokeLinejoin="round"
-            />
-          ) : (
-            <path key={i} d={d} fill="currentColor" fillRule="evenodd" />
-          )
-        )}
+        {[MARK_LOOP, MARK_RING].map((d) => (
+          <path key={d} d={d} fill="currentColor" fillRule="evenodd" />
+        ))}
       </svg>
     </div>
   );

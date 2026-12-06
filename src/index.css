@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ─────────────────────────────────────────────
-   Design tokens — warm editorial, light + dark
+   Design tokens
    ───────────────────────────────────────────── */
 
 @theme {
@@ -20,17 +20,6 @@
   --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
 
   --radius: 0.1875rem;
-
-  --animate-ticker: ticker 60s linear infinite;
-
-  @keyframes ticker {
-    from {
-      transform: translateX(0);
-    }
-    to {
-      transform: translateX(-50%);
-    }
-  }
 }
 
 /* Declared outside @theme on purpose: Tailwind only emits in-theme keyframes
@@ -71,22 +60,12 @@
     --accent: #6a4f96;
   }
 
-  .dark {
-    --background: #131210;
-    --foreground: #f5f4ef;
-    --muted: #232220;
-    --muted-foreground: #a3a098;
-    --border: rgba(245, 244, 239, 0.12);
-    --card: #1b1a17;
-    --brand: #b49ae6;
-    --accent: #8f74c4;
-  }
-
   * {
     border-color: var(--border);
   }
 
   html {
+    color-scheme: light;
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
     -webkit-font-smoothing: antialiased;
@@ -97,7 +76,6 @@
     color: var(--foreground);
     font-family: var(--font-sans);
     font-feature-settings: "rlig" 1, "calt" 1;
-    transition: background-color 0.4s ease, color 0.4s ease;
   }
 
   ::selection {
@@ -185,16 +163,6 @@
   letter-spacing: 0.2em;
 }
 
-@utility ticker-track {
-  width: max-content;
-  will-change: transform;
-  animation: var(--animate-ticker);
-
-  @media (prefers-reduced-motion: reduce) {
-    animation: none;
-  }
-}
-
 /* Hero headline: each line rises out of its own overflow-hidden mask */
 @utility line-mask {
   overflow: hidden;
@@ -240,15 +208,8 @@
   }
 }
 
-/* Photo grade. +10% saturation either way; warm and cosy under the light
-   palette, cooler under the dark one. Done in CSS rather than baking two
-   copies of every photo — the theme swap is then instant and costs no extra
-   download. */
 .photo-grade {
   filter: saturate(1.1) contrast(1.02) brightness(1.02);
-}
-.dark .photo-grade {
-  filter: saturate(1.1) contrast(1.04) brightness(0.98) hue-rotate(-4deg);
 }
 
 /* Soft-light tint carries the temperature; the filter alone can't shift hue
@@ -256,9 +217,6 @@
 .photo-tint {
   background-color: rgb(255 138 61 / 0.1);
   mix-blend-mode: soft-light;
-}
-.dark .photo-tint {
-  background-color: rgb(86 138 226 / 0.3);
 }
 
 /* Hide the native cursor only where the custom one is actually drawn */

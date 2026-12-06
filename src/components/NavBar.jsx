@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { cn } from "@/lib/utils";
-import { ThemeToggle } from "./ThemeToggle";
 
 const sections = [
   { name: "about", hash: "#about" },
@@ -122,11 +121,9 @@ export const NavBar = () => {
             >
               resume ↗
             </a>
-            <ThemeToggle />
           </nav>
 
-          <div className="flex items-center gap-5 md:hidden">
-            <ThemeToggle />
+          <div className="md:hidden">
             <button
               type="button"
               onClick={() => setIsMenuOpen((open) => !open)}

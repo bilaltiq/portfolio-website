@@ -40,7 +40,7 @@ const stack = [
   { name: "Node.js", use: "backend", src: nodejsLogo },
   { name: "Tailwind", use: "frontend design", src: tailwindLogo },
   { name: "JavaScript", use: "core web language", src: JSLogo },
-  { name: "Git", use: "well… it's git", src: gitLogo },
+  { name: "Git", use: "version control", src: gitLogo },
 ];
 
 export const TechStack = () => (
@@ -52,7 +52,6 @@ export const TechStack = () => (
         tech stack
         <span className="mono-label">({stack.length})</span>
       </h2>
-      <span className="mono-label">what i reach for</span>
     </div>
 
     {/* Single-hairline grid: collapse the gap and let cell borders overlap */}
@@ -66,14 +65,12 @@ export const TechStack = () => (
           <span className="mono-label absolute right-3 top-3 !text-[10px] opacity-40">
             {String(i + 1).padStart(2, "0")}
           </span>
-          {/* Full colour rather than grayscale — several logos are near-black and
-              disappear against the dark palette once desaturated. */}
           <img
             src={tech.src}
             alt=""
             aria-hidden="true"
             loading="lazy"
-            className="mb-4 h-8 w-8 object-contain opacity-80 transition-[opacity,transform] duration-300 group-hover:scale-105 group-hover:opacity-100 dark:brightness-110"
+            className="mb-4 h-8 w-8 object-contain opacity-80 transition-[opacity,transform] duration-300 group-hover:scale-105 group-hover:opacity-100"
           />
           <p className="text-sm font-medium tracking-tight">{tech.name}</p>
           <p className="mono-label mt-1 !tracking-[0.12em]">{tech.use}</p>

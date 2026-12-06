@@ -168,8 +168,6 @@ export const Photography = () => {
         <header className="container-site relative pb-10 pt-28 md:pb-14 md:pt-36">
           <MarkWatermark side="right" size="62vmin" top="4%" drift={70} />
 
-          <p className="mono-label mb-6">off duty — {photos.length || "no"} frames</p>
-
           <h1 className="text-[clamp(2.8rem,11vw,9rem)] font-black leading-[0.95] tracking-[-0.04em]">
             <span className="line-mask block">
               <span className="line-rise">
@@ -181,13 +179,10 @@ export const Photography = () => {
           <div className="mt-8 grid gap-6 border-t border-border pt-6 md:grid-cols-12">
             <div className="md:col-span-6">
               <p className="text-base leading-[1.6] text-muted-foreground">
-                off the clock. mostly cities, and whatever light i catch on the way
-                somewhere.
+                Mostly photos I take while walking around cities.
               </p>
-              {/* Credit line. α and σ are Sony's and Sigma's own marks. */}
               <p className="mono-label mt-4">
-                shot on sony <span className="font-sans">α</span>6700 and{" "}
-                <span className="font-sans">σ</span> 18-50mm dc dn
+                Sony α6700 with a Sigma 18–50mm DC DN
               </p>
             </div>
             <div className="flex gap-10 md:col-span-6 md:justify-end">
@@ -232,7 +227,7 @@ export const Photography = () => {
 
           <div className="mt-16 border-t border-border pt-6">
             <Link to="/" className="link-line text-sm font-medium">
-              ← back to the index
+              ← back home
             </Link>
           </div>
         </section>
