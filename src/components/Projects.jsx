@@ -136,13 +136,13 @@ export const Projects = () => {
   return (
     <section id="work" className="container-site relative isolate pt-24 md:pt-32">
     <MarkWatermark
-      side="right"
-      size="86vmin"
-      top="2rem"
-      offset="-14%"
+      side="left"
+      size="min(115vw, 90rem)"
+      top="clamp(18rem, 33vw, 29rem)"
+      offset="50%"
       drift={36}
-      opacity="opacity-[0.09]"
-      className="blur-md"
+      opacity="opacity-[0.12]"
+      className="-translate-x-1/2 -translate-y-1/2 blur-md"
     />
 
     <div className="section-rule mb-8 md:mb-10">
