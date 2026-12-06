@@ -9,6 +9,9 @@ const lines = [
   <>
     &amp; tech<span className="text-brand">.</span>
   </>,
+  <>
+    also love talking<span className="text-brand">.</span>
+  </>,
 ];
 
 export const HeroSection = () => (
