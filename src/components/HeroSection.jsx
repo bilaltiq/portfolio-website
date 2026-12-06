@@ -47,9 +47,10 @@ export const HeroSection = () => (
         className="mt-9 max-w-[34rem] opacity-0"
         style={{ animation: "fade-up 0.7s ease-out 0.55s forwards" }}
       >
-        <p className="text-base leading-[1.5] text-muted-foreground">
-          I co-founded Layout, a tool for planning rooms in 3D. At
-          Finosu, I built voice and chat tools for people managing their loans.
+        <p className="text-base lowercase leading-[1.5] text-muted-foreground">
+          i build things that go live inside someone else's stack. at finosu that was
+          llm voice and chat across 12 lenders, in front of 151.6k borrowers. before
+          that, cuda and graph networks at google explorecsr.
         </p>
 
         <div className="mt-5 flex flex-col gap-2.5 sm:max-w-[24rem]">
