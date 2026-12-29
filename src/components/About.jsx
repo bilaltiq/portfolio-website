@@ -5,7 +5,7 @@ import { ShowMore } from "./ShowMore";
 const experience = [
   {
     org: "Finosu (YC S24)",
-    role: "Forward Deployed Engineer, Intern",
+    role: "TPM Intern",
     place: "New York, NY",
     period: "Jun — Aug 2026",
     notes: [
